@@ -43,7 +43,7 @@ public class mergeSort {
         int r = 0;
 
         while (l < leftSize && r < rightSize) {
-            if (leftArray[i] < rightArray[r]) {
+            if (leftArray[l] < rightArray[r]) {
                 array[i] = leftArray[l];
                 i++;
                 l++;
