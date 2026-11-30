@@ -3,7 +3,7 @@ public class mergeSort {
     public static void main(String[] args) {
         // uses O(nlogn)
 
-        int[] array = {1,2,3,4,5,6};
+        int[] array = {6,1,3,5,4,2,3};
 
         mergeSort(array);
 
